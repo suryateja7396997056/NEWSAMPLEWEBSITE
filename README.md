@@ -93,7 +93,7 @@ git push -u origin main
 5. Click **Save**
 
 Your live site will be available at:
-`https://YOUR_USERNAME.github.io/aster-ramesh-hospital-website/`
+**https://suryateja7396997056.github.io/NEWSAMPLEWEBSITE/**
 
 ---
 
