@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Specialities & Services | Aster Ramesh Hospital</title>
+  <meta name="description" content="Explore 22+ world-class medical specialities at Aster Ramesh Hospital, Vijayawada. Advanced Cardiology, Neurology, Oncology, Orthopaedics and more.">
+  <link rel="stylesheet" href="./css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <div class="logo">AR</div>
+        <div><div style="font-weight:700;">Aster Ramesh</div><div style="font-size:0.65rem;color:var(--color-text-light);">HOSPITAL</div></div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html" class="active">Specialities</a>
+        <a href="doctors.html">Our Doctors</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <button class="btn btn-primary" data-open-appointment>Book Appointment</button>
+        <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <button class="close-btn" aria-label="Close menu">&times;</button>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Specialities</a>
+    <a href="doctors.html">Our Doctors</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- HEADER -->
+  <header style="padding:120px 0 60px;background:var(--color-primary);color:white;text-align:center;">
+    <div class="container">
+      <div style="color:#48CAE4;letter-spacing:2px;font-size:0.85rem;margin-bottom:10px;">CENTRES OF EXCELLENCE</div>
+      <h1 style="color:white;">Medical Specialities &amp; Services</h1>
+      <p style="max-width:620px;margin:16px auto 0;opacity:0.85;">Advanced care across every major medical discipline — delivered with precision, compassion, and cutting-edge technology.</p>
+    </div>
+  </header>
+
+  <!-- FILTERS + SEARCH -->
+  <div class="container" style="margin-top:-30px;">
+    <div class="glass" style="padding:20px 26px;border-radius:var(--radius-xl);display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+      <input type="text" id="service-search" placeholder="Search specialities (e.g. cardiology, cancer, spine...)" 
+             style="flex:1;min-width:260px;padding:14px 20px;border-radius:var(--radius-full);border:1px solid #E2E8F0;font-size:0.95rem;">
+      
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-secondary service-filter-btn active" data-filter="all" style="padding:10px 20px;font-size:0.85rem;">All</button>
+        <button class="btn btn-secondary service-filter-btn" data-filter="cardiac" style="padding:10px 20px;font-size:0.85rem;">Cardiac</button>
+        <button class="btn btn-secondary service-filter-btn" data-filter="neuro" style="padding:10px 20px;font-size:0.85rem;">Neuro</button>
+        <button class="btn btn-secondary service-filter-btn" data-filter="cancer" style="padding:10px 20px;font-size:0.85rem;">Oncology</button>
+        <button class="btn btn-secondary service-filter-btn" data-filter="surgery" style="padding:10px 20px;font-size:0.85rem;">Surgery</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES GRID -->
+  <section class="section">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;">
+
+        <!-- Service Cards -->
+        <div class="service-card card" data-category="cardiac" style="padding:24px;">
+          <h3>Cardiology &amp; Cardiac Surgery</h3>
+          <p>Interventional cardiology, electrophysiology, heart failure clinic, and beating-heart bypass surgery.</p>
+          <div style="margin-top:14px;font-size:0.8rem;color:var(--color-accent);font-weight:600;">24×7 Cardiac Emergency</div>
+        </div>
+
+        <div class="service-card card" data-category="neuro" style="padding:24px;">
+          <h3>Neurology &amp; Neurosurgery</h3>
+          <p>Stroke unit, epilepsy program, deep brain stimulation, and complex skull base surgery.</p>
+        </div>
+
+        <div class="service-card card" data-category="cancer" style="padding:24px;">
+          <h3>Medical &amp; Surgical Oncology</h3>
+          <p>Comprehensive cancer care including chemotherapy, immunotherapy, robotic surgery, and bone marrow transplant.</p>
+        </div>
+
+        <div class="service-card card" data-category="surgery" style="padding:24px;">
+          <h3>Orthopaedics &amp; Joint Replacement</h3>
+          <p>Robotic knee &amp; hip replacement, spine surgery, sports medicine, and complex trauma.</p>
+        </div>
+
+        <div class="service-card card" data-category="surgery" style="padding:24px;">
+          <h3>General &amp; Minimally Invasive Surgery</h3>
+          <p>Laparoscopic and robotic procedures for hernia, gallbladder, colorectal, and bariatric surgery.</p>
+        </div>
+
+        <div class="service-card card" data-category="neuro" style="padding:24px;">
+          <h3>Emergency &amp; Trauma Care</h3>
+          <p>Level-1 trauma center with 24×7 emergency physicians, neurosurgeons, and critical care support.</p>
+        </div>
+
+        <div class="service-card card" data-category="cardiac" style="padding:24px;">
+          <h3>Critical Care &amp; ICU</h3>
+          <p>186-bed ICU complex with ECMO, CRRT, and dedicated intensivist-led teams.</p>
+        </div>
+
+        <div class="service-card card" data-category="surgery" style="padding:24px;">
+          <h3>Gastroenterology &amp; Hepatology</h3>
+          <p>Advanced therapeutic endoscopy, ERCP, liver clinic, and transplant evaluation.</p>
+        </div>
+
+        <div class="service-card card" data-category="surgery" style="padding:24px;">
+          <h3>Urology &amp; Renal Transplant</h3>
+          <p>Robotic prostatectomy, kidney transplant program, and comprehensive stone management.</p>
+        </div>
+
+        <div class="service-card card" data-category="surgery" style="padding:24px;">
+          <h3>Obstetrics &amp; Gynecology</h3>
+          <p>High-risk pregnancy, laparoscopic hysterectomy, fertility services, and gynecologic oncology.</p>
+        </div>
+
+        <div class="service-card card" data-category="surgery" style="padding:24px;">
+          <h3>Pediatrics &amp; Neonatology</h3>
+          <p>Level-3 NICU, pediatric cardiology, neurology, and adolescent medicine.</p>
+        </div>
+
+        <div class="service-card card" data-category="cancer" style="padding:24px;">
+          <h3>Ophthalmology</h3>
+          <p>Premium cataract surgery, vitreo-retinal services, cornea transplant, and refractive surgery.</p>
+        </div>
+
+        <div class="service-card card" data-category="surgery" style="padding:24px;">
+          <h3>ENT &amp; Head Neck Surgery</h3>
+          <p>Cochlear implants, advanced sinus surgery, voice clinic, and head &amp; neck oncology.</p>
+        </div>
+
+        <div class="service-card card" data-category="surgery" style="padding:24px;">
+          <h3>Plastic &amp; Reconstructive Surgery</h3>
+          <p>Microsurgery, burns care, aesthetic surgery, and post-cancer reconstruction.</p>
+        </div>
+
+        <div class="service-card card" data-category="surgery" style="padding:24px;">
+          <h3>Physiotherapy &amp; Rehabilitation</h3>
+          <p>Neuro-rehab, sports rehab, post-surgical recovery, and pain management programs.</p>
+        </div>
+
+        <div class="service-card card" data-category="cardiac" style="padding:24px;">
+          <h3>Preventive Health Checkups</h3>
+          <p>Comprehensive executive health packages, cardiac screening, and wellness programs.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container" style="text-align:center;opacity:0.75;font-size:0.9rem;">
+      © 2025 Aster Ramesh Hospital • <a href="index.html" style="color:inherit;">Return Home</a>
+    </div>
+  </footer>
+
+  <button id="back-to-top">↑</button>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
